@@ -1,0 +1,2 @@
+# 📝 Wiki: Pickr
+Pickr es una aplicación de escritorio desarrollada en Python con la librería customtkinter. Su objetivo principal es permitir a los usuarios crear una lista de elementos (opciones, tareas, nombres, etc.) y elegir uno de ellos de forma completamente aleatoria con un solo clic.
